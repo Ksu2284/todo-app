@@ -10,6 +10,7 @@ const calendarHeading = document.querySelector("#calendar-heading");
 const storageMessage = document.querySelector("#storage-message");
 const previousWeek = document.querySelector("#previous-week");
 const nextWeek = document.querySelector("#next-week");
+const thisWeek = document.querySelector("#this-week");
 
 let habits = [];
 let canSave = true;
@@ -76,6 +77,8 @@ function render() {
   const end = addDays(weekStart, 6);
   const formatDate = new Intl.DateTimeFormat(undefined, { month: "short", day: "numeric", year: "numeric" });
   weekHeading.textContent = `${formatDate.format(weekStart)} – ${formatDate.format(end)}`;
+  const onCurrentWeek = dateKey(weekStart) === dateKey(getWeekStart(new Date()));
+  thisWeek.classList.toggle("is-hidden", onCurrentWeek);
   emptyState.hidden = habits.length > 0 || !canSave;
   calendarHeading.replaceChildren();
   habitList.replaceChildren();
@@ -174,6 +177,13 @@ previousWeek.addEventListener("click", () => {
 nextWeek.addEventListener("click", () => {
   weekStart = addDays(weekStart, 7);
   render();
+});
+
+thisWeek.addEventListener("click", () => {
+  weekStart = getWeekStart(new Date());
+  render();
+  // The button hides itself, so move focus to the week heading instead of losing it.
+  weekHeading.focus();
 });
 
 loadHabits();
