@@ -28,9 +28,12 @@
         <button id="previous-week" class="nav-button" type="button" aria-label="Previous week">&#8592;</button>
         <div>
           <p class="section-label">YOUR WEEK</p>
-          <h2 id="week-heading"></h2>
+          <h2 id="week-heading" tabindex="-1"></h2>
         </div>
         <button id="next-week" class="nav-button" type="button" aria-label="Next week">&#8594;</button>
+      </div>
+      <div class="week-reset">
+        <button id="this-week" class="this-week-button" type="button">Back to this week</button>
       </div>
       <p id="storage-message" class="storage-message" role="alert" hidden></p>
       <div id="calendar-heading" class="calendar-heading"></div>

@@ -141,6 +141,35 @@ h2 {
   background: #edf3ec;
 }
 
+h2:focus {
+  outline: none;
+}
+
+.week-reset {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.this-week-button {
+  padding: 6px 14px;
+  border: 1px solid #d5e0d7;
+  border-radius: 999px;
+  background: #f8faf7;
+  color: #376c50;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.this-week-button:hover {
+  background: #edf3ec;
+}
+
+/* Keeps its space when hidden so the calendar below doesn't jump. */
+.this-week-button.is-hidden {
+  visibility: hidden;
+}
+
 .storage-message {
   color: #a13030;
   font-size: 0.9rem;
@@ -169,7 +198,7 @@ h2 {
 }
 
 .calendar-heading {
-  margin-top: 24px;
+  margin-top: 16px;
   padding-bottom: 12px;
   color: #78887e;
   font-size: 0.75rem;
