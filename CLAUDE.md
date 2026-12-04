@@ -40,6 +40,7 @@ These can each be checked by looking at the running app or the folder.
 - **Dates are stored as local `YYYY-MM-DD` strings**, never as timestamps, so a habit ticked at 23:50 counts for that day.
 - **The week appears once above the habit list**, with each habit's daily checkboxes aligned below its dates.
 - **The layout works at 360px wide** with no horizontal scrolling.
+- **Bump the version on asset links when CSS or JS changes.** `index.html` loads `styles.css?v=N` and `app.js?v=N`; raise `N` in the same commit so browsers don't keep a stale cached copy on the live site (GitHub Pages caches files for 10 minutes).
 - **Empty state is friendly.** With no habits, the page shows a short hint about how to add the first one, not a blank screen.
 
 ## Do not
