@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habit tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <p class="eyebrow">A LITTLE EVERY DAY</p>
+      <h1>Habit tracker</h1>
+      <p class="intro">Make space for the habits that matter to you.</p>
+    </header>
+
+    <form id="habit-form" class="add-form">
+      <label for="habit-name">New habit</label>
+      <div class="add-controls">
+        <input id="habit-name" name="habit" type="text" placeholder="e.g. Go for a walk" required>
+        <button type="submit">Add habit</button>
+      </div>
+    </form>
+
+    <section class="tracker" aria-labelledby="week-heading">
+      <div class="week-navigation">
+        <button id="previous-week" class="nav-button" type="button" aria-label="Previous week">&#8592;</button>
+        <div>
+          <p class="section-label">YOUR WEEK</p>
+          <h2 id="week-heading"></h2>
+        </div>
+        <button id="next-week" class="nav-button" type="button" aria-label="Next week">&#8594;</button>
+      </div>
+      <p id="storage-message" class="storage-message" role="alert" hidden></p>
+      <div id="calendar-heading" class="calendar-heading"></div>
+      <p id="empty-state" class="empty-state">No habits yet. Add one above to get started.</p>
+      <ul id="habit-list" class="habit-list"></ul>
+    </section>
+  </main>
+</body>
+</html>

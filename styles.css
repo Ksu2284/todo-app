@@ -1,0 +1,261 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #263a32;
+  background: #f5f7f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #82a895;
+  outline-offset: 3px;
+}
+
+.app {
+  width: min(100% - 32px, 680px);
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.page-header {
+  margin-bottom: 36px;
+}
+
+.eyebrow,
+.section-label {
+  color: #6a8576;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 10px 0;
+  font-size: clamp(2.2rem, 7vw, 3rem);
+  letter-spacing: -0.05em;
+}
+
+.intro {
+  margin: 0;
+  color: #687970;
+}
+
+.add-form,
+.tracker {
+  background: #fff;
+  border: 1px solid #e3ebe3;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgb(34 65 46 / 4%);
+}
+
+.add-form {
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.add-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 650;
+  font-size: 0.9rem;
+}
+
+.add-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.add-controls input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d5e0d7;
+  border-radius: 8px;
+  color: inherit;
+}
+
+.add-controls button {
+  flex: none;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: #376c50;
+  color: white;
+  font-weight: 650;
+}
+
+.add-controls button:hover {
+  background: #28573e;
+}
+
+.tracker {
+  padding: 24px;
+}
+
+.week-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  text-align: center;
+}
+
+.section-label {
+  margin: 0 0 6px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.nav-button {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  border: 1px solid #e0e9e1;
+  border-radius: 10px;
+  background: #f8faf7;
+  color: #376c50;
+  font-size: 1.2rem;
+}
+
+.nav-button:hover {
+  background: #edf3ec;
+}
+
+.storage-message {
+  color: #a13030;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.empty-state {
+  margin: 24px 0 12px;
+  color: #78887e;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.habit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.calendar-heading,
+.habit {
+  display: grid;
+  grid-template-columns: minmax(0, 2.5fr) repeat(7, minmax(0, 1fr));
+  align-items: center;
+  gap: 2px;
+}
+
+.calendar-heading {
+  margin-top: 24px;
+  padding-bottom: 12px;
+  color: #78887e;
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.calendar-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+}
+
+.habit {
+  padding: 12px 0;
+  border-top: 1px solid #edf1ed;
+}
+
+.habit-heading {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding-right: 4px;
+}
+
+.habit-name {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 650;
+}
+
+.remove-button {
+  flex: none;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #8a726f;
+  font-size: 0.85rem;
+}
+
+.remove-button:hover {
+  color: #9c3d36;
+  text-decoration: underline;
+}
+
+.day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  border-radius: 6px;
+}
+
+.day.completed {
+  background: #e7f2e8;
+}
+
+.day-number {
+  color: #42584b;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.day input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: #376c50;
+  cursor: pointer;
+}
+
+@media (max-width: 400px) {
+  .app {
+    padding: 36px 0;
+  }
+
+  .tracker,
+  .add-form {
+    padding: 18px;
+  }
+
+  .add-controls button {
+    padding-inline: 12px;
+  }
+}
